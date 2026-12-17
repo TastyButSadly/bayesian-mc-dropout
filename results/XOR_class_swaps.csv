@@ -1,0 +1,9 @@
+dataset,seed,class_id,err_bald_only,err_mc_only
+XOR,42,0,238,6
+XOR,42,1,233,15
+XOR,43,0,295,11
+XOR,43,1,248,13
+XOR,44,0,249,4
+XOR,44,1,249,16
+XOR,45,0,234,19
+XOR,45,1,292,2

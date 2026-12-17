@@ -1,0 +1,5 @@
+dataset,seed,n_swap,err_bald_only,err_mc_only,denominator,n_same
+XOR,42,1200,471,21,4800,3600
+XOR,43,1200,543,24,4800,3600
+XOR,44,1200,498,20,4800,3600
+XOR,45,1200,526,21,4800,3600
